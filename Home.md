@@ -13,13 +13,15 @@ Through this project, I can showcase the full spectrum of software quality pract
 ## 📑 Documentation Index
 - [📋 Project Requirements](Project_Requirements)
 - [📜 Business Rules](Business_Rules)
-- [👨‍💻 User Guide](User_Guide)
+- [👨‍💻 User_Stories](User_Stories)
 - [🛠️ System Architecture](System_Architecture)
 - [🧪 Test Cases](Test_Cases)
-- [📝 Test Plan](Test_Plan)
-- [🐞 Defect Reporting](Defect_Reporting)
+- [🧪 Test Heuristics](Test_Heuristics)
+- [📝 Test Plan and Strategy](Test_Plan_Strategy)
+- [🐞 Defects Report](Defects_Report)
+- [📊 Session Report](Session_Report)
 - [🚀 Roadmap & Future Releases](Roadmap_and_Future_Releases)
-- [🎯 Overall Goal](Overall_Goal)
+- [🎯 Automated Tests](Automated_Tests)
 
 ---
 
